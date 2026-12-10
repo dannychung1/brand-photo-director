@@ -121,7 +121,7 @@ Three things testing proved, useful for any image you ask for:
 template/brand-photo-director/   the skill, ready to use or make your own
 examples/beautifulai/            the full Beautiful.ai version
 docs/                            gallery and before/after
-dist/                            zips, also attached to each release
+dist/                            the skill zip, also attached to each release
 ```
 
 ## Disclaimer
