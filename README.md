@@ -2,7 +2,7 @@
 
 **Un-slop your brand photography.**
 
-Candid lifestyle photography for your B2B brand, capturing the moments where the work wins.
+Candid lifestyle photography for your B2B brand, capturing winning moments at work.
 
 The point of view is simple. **The win belongs to the person. The product is why it was possible.** Every frame is about someone's idea landing, never about the software.
 
