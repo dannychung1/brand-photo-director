@@ -2,9 +2,7 @@
 
 **Un-slop your brand photography.**
 
-Candid lifestyle photography for your B2B brand, capturing winning moments at work.
-
-The point of view is simple. **The win belongs to the person. The product is why it was possible.** Every frame is about someone's idea landing, never about the software.
+Get candid lifestyle photography for your B2B brand, capturing winning moments at work. Tell professional stories where **the wins always belong to a real person and the product was what made it possible.** Every frame is an idea landing with technology as support.
 
 A Claude skill that art-directs on-brand AI photography, from a plain brief to reviewed images.
 
