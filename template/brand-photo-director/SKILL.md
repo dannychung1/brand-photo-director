@@ -9,7 +9,8 @@ This skill gives a team its brand's photo direction without a creative director 
 
 ## How it works
 
-- **The brand profile decides.** `brand/brand-profile.md` holds the brand's casting range, places, light, lens, wardrobe and color, and its must-holds. `brand/moments.md` holds the story moments. Fill both in once per brand.
+- **The brand profile decides.** `brand/brand-profile.md` holds the brand and the look: must-holds, light, camera, feel, casting, places and wardrobe. `brand/moments.md` holds the story moments. **Read both in full before choosing, never a preview.**
+- **The brand changes; the look holds.** A brand the person names, in the chat or in the profile's `brand:` block, changes only name, colors, customers, cities and what's off-limits. The photography direction never changes.
 - **The brief stays short.** Image models follow a short brief, about 1,500 to 2,500 characters, better than a long list of rules. Long rule lists made images look airbrushed and stock in testing. Say each choice once.
 - **The rules live in the review.** `references/review-checklist.md` holds the brand's finer rules. A failure found in review becomes a new checklist line, never a new rule in the prompt.
 
@@ -19,6 +20,7 @@ This skill gives a team its brand's photo direction without a creative director 
 
 Work out:
 
+0. **Their brand.** If the person names their brand in the request, use it for the `brand:` block only. Places follow their customers' world (a restaurant for restaurant ops, a site trailer for construction). Everything else comes from the profile's look.
 1. **Hero.** A person at work, or the product (a device with a screen that real work goes into later).
 2. **Where it runs.** This decides copy space and aspect ratio. If the request doesn't make it clear, ask once, with options:
    - A slide or web hero with a headline (copy space on)
@@ -44,13 +46,23 @@ For each image, choose from the brand profile. Spread the choices across a batch
 
 Follow `references/brief-format.md` exactly: one paragraph for the person and the moment, then Light, Camera, Copy space (only when on), Must hold, and Feel. Describe what you want, not what you don't: "a matte graphite laptop with a smooth, unmarked lid" works where "no logo" fails.
 
+Before generating, check the brief against the profile's **Must hold** list and the brand's `never show`. Fix any clash first: a printed sheet in a hand breaks "no paper," so give them a closed laptop or empty hands instead.
+
 ### 4. Generate, if a tool is connected
 
-Follow `references/figma.md` for Figma, or the tool's own instructions. Say once that generating uses AI credits. Show every image to the person in the chat, not only in the tool.
+**Pick the tool:**
+
+- **Figma connected:** use it. It's the tested path; follow `references/figma.md`.
+- **No Figma, one other image tool:** say which one you'll use and what it costs, then go.
+- **No Figma, several image tools:** ask once which to use.
+- **Never switch tools on your own.** If a tool fails or needs a paid plan, stop, give the person the brief to paste into any image tool, and say why.
+- **Never use a presentation or design-doc tool** (decks, slides) to make or show photos.
+
+Say once that generating uses AI credits. Show every image to the person in the chat, not only in the tool.
 
 ### 5. Review every image
 
-Look at each image at full size, then run `references/review-checklist.md`. Give pass or fix for each point, the strongest variant, and the exact change for each fix. Be strict: you wrote the brief, so it's easy to see what you asked for instead of what's there. Check faces, hands, laptops, signs and casting closely.
+Look at each image at full size, then run `references/review-checklist.md`. **If you can't see the image** (the tool doesn't return it to you), say so plainly, don't call it reviewed, and ask the person to paste it into the chat so you can review it. Give pass or fix for each point, the strongest variant, and the exact change for each fix. Be strict: you wrote the brief, so it's easy to see what you asked for instead of what's there. Check faces, hands, laptops, signs and casting closely.
 
 Small slips like a faint logo or a readable background sign are faster to clean up by hand than to prompt away. Say so instead of rerunning.
 

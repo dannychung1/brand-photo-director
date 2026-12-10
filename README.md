@@ -54,8 +54,8 @@ flowchart LR
 
 You need a Claude plan that supports custom skills.
 
-1. **Add the skill.** Download `brand-photo-director.zip` from the [latest release](../../releases/latest). In Claude, open the Skills section of Settings and upload the zip.
-2. **Connect Figma (recommended).** In Claude's connector settings, connect Figma. This lets the skill make the images and review them in one go, with no copy and paste. Images use your Figma plan's AI credits.
+1. **Add the skill.** Download `brand-photo-director.zip` from the [latest release](../../releases/latest). In Claude, click **Plugins** in the left sidebar, then **Add → Upload plugin**, and choose the zip. Leave it zipped.
+2. **Connect Figma (recommended).** On the same Plugins page, add the Figma connector. The skill uses Figma first when several image tools are connected. This lets the skill make the images and review them in one go, with no copy and paste. Images use your Figma plan's AI credits.
 3. **Ask for an image.** *"I need three images of a sales lead heading into a client pitch, for a slide with a headline."*
 
 No Figma connector? It still works. The skill writes the brief, you paste it into ChatGPT, Gemini or any image tool, then share the image back for review.
