@@ -12,7 +12,7 @@ A Claude skill that art-directs on-brand AI photography, from a plain brief to r
 
 Built to remove the tells of AI slop: airbrushed faces, posed smiles, the same latte, the same skyline. This skill writes original photo briefs, the kind a great art director gives a photographer. Then it reviews every image against that direction and sharpens the brief for the next round.
 
-Built by [Danny Chung](https://dannymade.com).
+Directed by [Danny Chung](https://dannymade.com), built with Claude.
 
 ---
 
