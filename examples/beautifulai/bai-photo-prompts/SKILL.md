@@ -43,6 +43,8 @@ Work out the hero yourself: `Professional` (a pro at work), `Product` (our produ
 
 Name the headline's core feeling in a few words and turn it into something a camera can see: an action and a posture. "Confidence" is mid-answer, upright, one hand open, eyes on the person asking; not listening with a faint smile.
 
+Use the **story world** in `references/brand-rules.md` to pick what's at stake and the beat. It shapes the choice, never the prompt.
+
 Then map the brief onto the menus in `references/options.md`:
 
 - **Choose everything the brief implies,** and leave the rest to the engine. It varies what you don't set.
@@ -83,7 +85,7 @@ Be strict: you wrote the prompt, so it's easy to see what you asked for instead 
 - **The board.** One page in the side panel that works like a plain photo library: the passing images in a grid, grouped by brief. Hover to select or download one; select several to download them as a zip or compare them side by side; click for full screen and actual size. No favorites or albums.
 - **Background stays optional.** A small info button per image shows why it passed, what was fixed, the prompt (collapsed) and a link to the image in Figma.
 - **New versions land on the same board,** never a new page or tab.
-- **Figma:** passing images on the brief's page, labelled with the exact model; failures on a "Not used" page with their review notes.
+- **Figma holds the full record:** one new file per chat, one section per brief, one row each: the failed tries, then the image that passed, labelled with the exact model. Beside each image: the prompt, the verdict, why it passed or failed, and what was fixed. The board stays clean; Figma keeps everything.
 - **The chat reply** is a line or two: how many passed, and the specs.
 
 When the rules change, re-review every image on the board and pull any that now fail.

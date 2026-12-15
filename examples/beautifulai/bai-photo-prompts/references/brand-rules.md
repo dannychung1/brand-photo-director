@@ -54,3 +54,12 @@ Light falls from the same side across every layer, from the window in the photo 
 **By time of day.** Morning is clean and cool-neutral, low from one side. Midday puts the space clearly in shadow with one bright shaft or doorway finding the person, and no window in frame. Late afternoon is low sun, clear rather than golden. Dusk is a lamp or shop window on the near side of the face. Mid to darker overall, but low-key only when the moment calls for it.
 
 **Never** high-key and evenly lit, never a golden or orange wash. The room stays neutral to warm-neutral; the warmth lives in the skin.
+
+## The story world
+
+Use this to choose the moment and what's at stake. It never goes into the image prompt.
+
+- **The thesis:** Beautiful.ai keeps you ready for your most important work. You don't get ready; you stay ready, and you look impressive doing it.
+- **The stakes:** every reason people present: to close the deal, make the point, sell the idea, get the loan. And each slide is another chance to make a great impression and build a reputation with colleagues, bosses and clients.
+- **The wins are small and many:** the quick yes, the nod across the table, the follow-up that lands, the moment someone asks for the deck.
+- **The beats:** before (ready, not scrambling), during (in the flow, so easy it's second nature) and after (quiet pride and what's next).

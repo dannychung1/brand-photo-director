@@ -17,6 +17,19 @@ This skill gives a team its brand's photo direction without a creative director 
 
 ## Workflow
 
+### 0. The brand: ask once, remember it
+
+Before the intake, find the brand, in this order:
+
+1. **A brand the person names in the chat** wins for this run.
+2. **Filled-in `brand:` block** in `brand/brand-profile.md` (a team's own copy).
+3. **Claude's memory.** If the memory tools are in this chat, read memory for a saved brand for this skill.
+4. **None found:** add one question to the intake card: their website, plus optionally a brand color or two and who their customers are. Build the brand block from it (name, colors, customers, cities, never show) and show it in one line.
+   - **Memory tools in the chat:** save the brand block to memory, so later runs skip the question.
+   - **No memory tools (memory is off):** use the brand for this chat, and say once, in one line: "Turn on memory in Settings and I'll remember your brand, so I won't ask again." You can't turn memory on for them; never say you did.
+
+Never ask a busy user to edit a file. The brand changes only names, colors, customers, cities and what's off-limits; the photography direction never changes.
+
 ### 1. Intake: one card, one submit
 
 Ask everything at once, as one set of questions, never one at a time:
@@ -25,12 +38,15 @@ Ask everything at once, as one set of questions, never one at a time:
 2. **Where will it run?** Blog or web hero with no type (copy space off); hero with a headline on the image (copy space on); social (4:5 or square); or a mix.
 3. **How many to pick from?** 2, 3 or 4. Default 3.
 4. **Anything off-limits?** Optional.
+5. **Your website** (first run only, when no brand was found in step 0).
 
 If the request already answers these, skip the card, say what you chose in one line and go. Never ask a second round.
 
 ### 2. Read the headline's feeling, then choose
 
 Before any brief, name the headline's core feeling in a few words (confidence under scrutiny; relief after dropping a slow tool) and turn it into something a camera can see: an action and a posture. "Confidence" is mid-answer, upright, shoulders open, one hand open, eyes on the person asking; not listening with a faint smile.
+
+Use the profile's **story world** to pick what's at stake and the beat. It shapes the choice, never the prompt.
 
 Then choose for each image from the brand profile, spread across the batch so no two repeat:
 
@@ -49,7 +65,6 @@ Follow `references/brief-format.md` exactly. Check every brief against the profi
 - **Say what it will cost** in one line before the first generation: the number of images and, where the tool shows it, the credits. Go without waiting unless the person asked to approve costs.
 - **Figma connected:** use it; follow `references/figma.md`. It's the tested path.
 - **No Figma, one other image tool:** say which one and go. **Several:** ask once which.
-- **Midjourney** has no official API and forbids automation: write a Midjourney-formatted brief for the person to paste, then review the images they bring back.
 - **Never switch tools on your own,** and never use a deck or design-doc tool to make photos.
 - **Out of credits:** stop cleanly. Say how many images were made, which passed, and when credits reset if the tool says. Give the remaining briefs to paste anywhere.
 
@@ -68,7 +83,7 @@ Be strict: you wrote the brief, so it's easy to see what you asked for instead o
 - **The board.** Publish one page in the side panel that works like a plain photo library: a grid of the passing images, grouped by brief. Hover to select or download one; select several to download them as one zip or compare them side by side; click for full screen and actual size. No favorites or albums.
 - **Background stays optional.** A small info button per image shows why it passed, what was fixed along the way, the brief (collapsed) and a link to the image in Figma.
 - **Every new version lands on the same board,** never a new page or tab.
-- **Figma:** passing images on the brief's page, labelled with the exact model and version; failures moved to a "Not used" page with their review notes, so the lessons can become checklist lines.
+- **Figma holds the full record:** one new file per chat, one section per brief. Each section is one row: the failed tries, then the image that passed, each labelled with its exact model. Beside each image, its notes: the brief, the verdict, why it passed or failed, and what was fixed. It teaches non-designers what makes a good image and lets anyone pick the work back up. The board stays clean; Figma keeps everything.
 - **The chat reply** is a line or two: how many passed, and the specs (size, ratio, format).
 
 ### 7. When the rules change

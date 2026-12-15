@@ -2,7 +2,7 @@
 
 This profile is the look: candid lifestyle photography of professionals at work. It works as is.
 
-**Your brand changes only what's in the `brand:` block.** Fill it in here, or just tell Claude your brand in the chat or in a Claude Project's instructions. Name, colors, customers, cities and anything off-limits change. Places follow your customers' world. **Everything after the block is the photography direction, and it always holds, whatever the brand.**
+**Your brand changes only what's in the `brand:` block.** You never have to edit this file: on the first run the skill asks for your website, builds the brand for you and saves it to Claude's memory (when memory is on). A team can fill the block in here instead, so everyone shares one brand. Name, colors, customers, cities and anything off-limits change. Places follow your customers' world. **Everything after the block is the photography direction, and it always holds, whatever the brand.**
 
 Read this whole file before choosing anything, never a preview.
 
@@ -28,6 +28,16 @@ Check every brief against these and the brand's `never show` before generating.
 - Plants only by a window, where light would keep them alive. Never a plant beside, framing or filling space around the person.
 - Plain materials (wood, concrete, brick, linen) over white walls. No art on the walls, no skyline unless asked.
 - Full bleed, no border.
+
+## The story world
+
+Use this to choose the moment and what's at stake. It never goes into the image prompt.
+
+- **The thesis:** people earning and keeping a great reputation at work. Being impressive, and the satisfaction of it.
+- **Where it happens:** the whole life cycle of work, not just presentations: a casual meeting, a conversation with a colleague, the client call, the review, the walk in, the reply that lands.
+- **Who:** anyone from their first job to CEO, across industries, ages and cities, major and second cities alike.
+- **The beats:** the anticipation of a win, the win itself, and the moment right after it.
+- **A brand's own world** can replace this with its cast, their pressures and what winning looks like for them.
 
 ## The promise
 

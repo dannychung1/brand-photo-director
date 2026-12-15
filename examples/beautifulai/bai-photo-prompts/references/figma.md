@@ -5,7 +5,7 @@ Use the Figma connector's tools. Tool names and options change over time, so che
 ## Before generating
 
 1. **Start a session.** The Figma connector asks for a session on the target file before other file tools. Follow its instructions.
-2. **Pick the file.** Use the designer's Figma file if they give one; otherwise make a new design file in their drafts for the run. Use their plan, and ask which one if they have several.
+2. **One new file per chat.** Make a new design file in their drafts for the run, named "BAI photos · [headline] · [date]". Use their plan, and ask which one if they have several.
 3. **Read the model list.** The connector's models lag the Figma app and change names. Use what the connector offers today, never a name from memory.
 4. **Say what it costs** in one line before the first generation. Figma doesn't show per-model prices through the connector; a published table put Sunburst at about 2 credits, Gemini Lite at 6 and full Gemini at 16. Treat these as approximate.
 
@@ -16,14 +16,14 @@ Use the Figma connector's tools. Tool names and options change over time, so che
 - **Model.** Use what `scripts/build_prompt.js route` returns.
   - **Default: `gemini-3.1-flash-image`.** In December 2026 side-by-sides it gave the most filmic texture and the most believable expressions. The engine writes its light as where it lands on the person, which is what Gemini needs.
   - **`alt`: `gpt-image-2.5-flare`.** When directional light matters most and Gemini keeps dropping it, make one variant with Flare, which follows light, layout and build best.
-  - **Compare mode, for designers:** one image per available model on the same prompt. Sunburst is brighter and glossier, off our look by default; Flash Lite is nearly as filmic as Gemini at a lower cost.
+  - Run other models only when a designer asks to compare. Sunburst is brighter and glossier, off our look by default; Flash Lite is nearly as filmic as Gemini at a lower cost.
 - Paste the prompt as the engine wrote it. If realism is poor, try the other model before rewriting the prompt, and never add rule lists to it.
 
 ## Laying out the results
 
-- Passing images on the brief's page, in a row with even spacing, each named with the exact model, such as "BAI photo · pro · gemini-3.1-flash-image · v1".
-- Put the prompt used on the canvas beside the row as a text note.
-- Move failures to a "Not used" page with their review notes, so the lessons can become checklist lines.
+- One section per brief, one row per section: the failed tries left to right, the passing image last, each named with its version and exact model, such as "BAI photo · pro · gemini-3.1-flash-image · v2".
+- Under each image, a text note: the prompt (or what changed from the last try), the verdict, why it passed or failed, and the fix.
+- It's the paper trail: a lesson for non-designers, and a way to pick the work back up. The download board shows only what passed.
 
 ## Reviewing
 
