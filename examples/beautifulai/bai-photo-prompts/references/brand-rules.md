@@ -48,3 +48,9 @@ Cast wide across role, age, geography, ability and body, so every professional s
 ## Light
 
 Light falls from the same side across every layer, from the window in the photo to the glow in the product. Early-morning light feels full of possibility; late-afternoon light feels relaxed and confident. The sun is never in frame, only its light.
+
+**On the person.** Lit by accident: one real source in the scene plus the ambient fill, landing on the person. Warmth in the skin, real dynamic range across the face, a shadow side that stays readable and never black, no blown highlights, a small uneven hot spot and a soft rim. The space a step darker, the background dimmer still.
+
+**By time of day.** Morning is clean and cool-neutral, low from one side. Midday puts the space clearly in shadow with one bright shaft or doorway finding the person, and no window in frame. Late afternoon is low sun, clear rather than golden. Dusk is a lamp or shop window on the near side of the face. Mid to darker overall, but low-key only when the moment calls for it.
+
+**Never** high-key and evenly lit, never a golden or orange wash. The room stays neutral to warm-neutral; the warmth lives in the skin.

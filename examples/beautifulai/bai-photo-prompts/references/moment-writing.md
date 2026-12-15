@@ -22,7 +22,7 @@ The library in `scripts/ad-moments.js` is where the builder draws from. The skil
 
 - **fr, the frame:** one sentence, one frozen instant a camera could catch. Name a work action you can see in that place.
 - **b, the beat:** `before` (the held breath, potential), `during` (in the flow, so easy it's second nature) or `after` (the release, quiet pride and hope).
-- **g, where the eyes go:** a target in the frame or clearly implied. Never the middle distance.
+- **g, where the eyes go:** a target **in the frame**, on the side away from the light. Out of frame, models send the eyes to the window. Never the middle distance.
 - **at, the place:** where it happens, in plain words. For transit, a lobby, a café or a street, use `pl` instead: `subway`, `bus`, `taxi`, `car`, `train`, `platform`, `gate`, `lounge`, `plane`, `ferry`, `lobby`, `cafe` or `street`. A street becomes the civic center of a named city.
 - **pair:** `true` when two people share the moment. The engine casts the colleague as a clearly different person.
 
@@ -36,11 +36,12 @@ node scripts/build_prompt.js build '{"facet":"Professional","style":"Candid","se
 
 These came from reviewing real images. Each one failed when it was ignored.
 
-- **There's a story.** Something is at stake and the face shows it. A blank stare, even a candid one, fails.
+- **A moment, not a mood.** Something is at stake and the face shows it. A blankly satisfied look into the middle distance is stock and fails, however good the light. "Content, gazing out the window" is a mood; "rereading the client's reply, the breath going out of her, a small smile arriving" is a moment.
+- **Pay off the headline.** Name the headline's core feeling, then write it as an action and a posture a camera can see. "Confidence" is mid-answer, upright, one hand open, eyes on the person asking.
 - **It's about work.** The action ties to the deck, the meeting, the client or the team. Not a lifestyle moment.
 - **One instant, not a sequence.** "Closes the laptop and stands as boarding is called" is two moments. Pick one.
 - **The win happens here.** "The regional manager closes the deal" happens somewhere else. Show the moment around it.
-- **Hands stay natural.** No counting on fingers, no hand on the chin or face, no straightening someone's collar, no fist pumps or high fives.
+- **Hands stay natural and have a job:** on the table, rubbing the back of the neck, open and low mid-point. No counting on fingers, no hand on the chin or face, no straightening someone's collar, no fist pumps or high fives.
 - **Nothing in the hands that breaks a must-hold.** No phone in hand, no paper or notebooks, no mug on a train (a to-go cup only in public places).
 - **Leave the laptop out unless it's part of the story.** A look between two people, a breath at the door, a walk to the meeting: write "hands free" and the engine drops every laptop line. Image models show off any prop they're given, held up like a sign.
 - **When a laptop is carried, it's an afterthought.** Tucked under one arm or held by its edge at their side, partly hidden. Never "against her hip" or held in front.

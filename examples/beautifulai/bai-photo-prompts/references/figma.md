@@ -5,25 +5,33 @@ Use the Figma connector's tools. Tool names and options change over time, so che
 ## Before generating
 
 1. **Start a session.** The Figma connector asks for a session on the target file before other file tools. Follow its instructions.
-2. **Pick the file.** Ask the designer for the Figma file link they're working in. If they don't have one, offer to make a new design file in their drafts. Use their plan, and ask which one if they have several.
-3. **Say what it costs.** Each generated image uses Figma AI credits on that file's plan, and models cost different amounts. Say this once, in 1 line, before the first generation.
+2. **Pick the file.** Use the designer's Figma file if they give one; otherwise make a new design file in their drafts for the run. Use their plan, and ask which one if they have several.
+3. **Read the model list.** The connector's models lag the Figma app and change names. Use what the connector offers today, never a name from memory.
+4. **Say what it costs** in one line before the first generation. Figma doesn't show per-model prices through the connector; a published table put Sunburst at about 2 credits, Gemini Lite at 6 and full Gemini at 16. Treat these as approximate.
 
 ## Generating
 
-- Generate 3 or 4 variants from the same prompt, unless the designer asks for fewer.
-- **Aspect ratio: 3:2 landscape by default** (width 1536, height 1024). It's the most usable start: it crops to 16:9 for slides and web heroes and to 4:5 for social without regenerating, and the prompt asks for room around the person so both crops work. Only change it when the designer names a single placement.
-- **Model.** Use what `scripts/build_prompt.js route` returns. The default is `gpt-image-2.5-flare`: in December 2026 side-by-sides it gave the most natural hands and props, the moodiest motivated light, fewer logos and a full 1536×1024 image. When `route` also returns `alt` (`gemini-3.1-flash-image`), the eyes need to land on something distant, through glass or across a space, which GPT Image often misses (a colleague beside them is fine); make one extra variant with Gemini. `gpt-image-2.5-sunburst` is a fine brighter, more polished option when someone asks for that, but it's off our look by default.
-- Paste the prompt as the builder wrote it. If realism is poor, try the other model before rewriting the prompt, and never add rule lists to it.
+- Generate the number of variants the intake asked for, default 3.
+- **Aspect ratio: 3:2 landscape by default** (1536 × 1024 on GPT Image; Gemini returns 1264 × 848). It crops to 16:9 for slides and web heroes and to 4:5 for social; crops center on the hero's face. Use 4:5 only when the designer names social alone.
+- **Model.** Use what `scripts/build_prompt.js route` returns.
+  - **Default: `gemini-3.1-flash-image`.** In December 2026 side-by-sides it gave the most filmic texture and the most believable expressions. The engine writes its light as where it lands on the person, which is what Gemini needs.
+  - **`alt`: `gpt-image-2.5-flare`.** When directional light matters most and Gemini keeps dropping it, make one variant with Flare, which follows light, layout and build best.
+  - **Compare mode, for designers:** one image per available model on the same prompt. Sunburst is brighter and glossier, off our look by default; Flash Lite is nearly as filmic as Gemini at a lower cost.
+- Paste the prompt as the engine wrote it. If realism is poor, try the other model before rewriting the prompt, and never add rule lists to it.
 
 ## Laying out the results
 
-- Place the variants in a row with even spacing, and name each frame clearly, such as "BAI photo · pro · beat 2 · v1".
-- Put the prompt used on the canvas beside the row as a text note, so the designer can see what produced each image and reuse it.
-- Keep a clean, unlabeled copy of the chosen image for export.
+- Passing images on the brief's page, in a row with even spacing, each named with the exact model, such as "BAI photo · pro · gemini-3.1-flash-image · v1".
+- Put the prompt used on the canvas beside the row as a text note.
+- Move failures to a "Not used" page with their review notes, so the lessons can become checklist lines.
 
 ## Reviewing
 
-Look at each generated image before judging it, using the image the tool returns or a screenshot of the frame. Then run `review-checklist.md`. Never pass an image you haven't looked at.
+Look at each generated image at full size before judging it, then run `review-checklist.md`. Never pass an image you haven't looked at.
+
+## Out of credits
+
+Figma returns an error when the plan's AI credits run out. Stop, say when they reset, and hand over the remaining prompts to paste into any image tool.
 
 ## Placing real work
 

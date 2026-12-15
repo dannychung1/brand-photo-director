@@ -23,8 +23,11 @@ Check every brief against these and the brand's `never show` before generating.
 
 - Every screen in frame is off or faces away, unless it's the blank product screen.
 - No readable text or logos on anything in focus; background signs only hint at a real place.
-- No paper, notebooks, cans or bottles; no phone in a hand; no hand on the chin or face.
+- No paper, notebooks, cans or bottles; no phone in a hand; no hand on the chin or face. The desk is clear except what the moment names.
 - To-go cups only in public places.
+- Plants only by a window, where light would keep them alive. Never a plant beside, framing or filling space around the person.
+- Plain materials (wood, concrete, brick, linen) over white walls. No art on the walls, no skyline unless asked.
+- Full bleed, no border.
 
 ## The promise
 
@@ -32,25 +35,32 @@ Professionals at their best, caught in the quiet moment just before, during or a
 
 ## Light
 
-- **The rule:** light comes from a real source in the scene (sun through a window, a shop window, a stage key light) and lands on the person, with a clear lit side and shadow side. The person is the brightest thing in the frame, however they show up: their face, their hands in a detail shot, or their face on a video call. The story is about them, so the light finds them first. The space falls off into soft shade. Never flat, overcast-looking or open shade.
-- **By time of day:**
-  - *Morning and late afternoon:* low sun raking across them, hard-edged patches of sun on the table and floor.
-  - *Midday:* a shaft of sun between buildings or through a window, crisp shadows.
-  - *Dusk:* the warm light of a shop window or lamp on the near side of the face, cool blue on the far side.
-  - *Transit:* platform light from the side; on a platform, sun slants across it.
-- **Color:** warm. White balance set a little warm, like Kodak Portra film, so even soft daylight feels warm. Skin stays warm on every skin tone, fair skin included, on the lit side and in the shadows; shadows and midtones run warm amber-brown, never gray or blue. Never an orange cast.
+The light is what makes these photographs, and the reason people look like themselves.
+
+- **The rule:** lit by accident. One real source in the scene (a window, a doorway, a shop window, a lamp, a stage key light) lands on the person, plus the ambient fill around them. It spotlights the person and their humanity; they're the brightest thing in the frame, however they show up: their face, their hands in a detail shot, their face on a video call.
+- **On the face:** warmth in the skin. Real dynamic range: a lit side and a shadow side, with the fall-off across the face visible. The shadow side stays readable, never black; no highlight blows out. A small, uneven hot spot (a cheek, an ear, the side of the neck) and a soft rim along the hair or shoulder. The target sits between "clean and natural" and "a touch overcooked": uneven is what makes it feel real.
+- **The space:** a step darker than the person, the background dimmer still. Mid to darker overall, but low-key only when the moment calls for it, never as a default.
+- **Red flags:** high-key and evenly lit (stock); a golden or orange wash (cliché); a shadow side crushed to black; a blown highlight; a rim you notice before the face; a lamp or window in frame brighter than the face.
+- **By time of day** (the time sets the light, never a single look):
+  - *Morning:* clean, cool-neutral daylight low from one side, a crisp edge on the face.
+  - *Midday:* the space clearly in shadow; one bright shaft or doorway of daylight finds the person. No window in frame.
+  - *Late afternoon:* low sun, clear rather than golden, raking across them.
+  - *Dusk and evening:* a lamp or shop window on the near side of the face, the far side cool.
+  - *Underground or transit:* the overhead or platform light, one pool on the person.
+- **Color:** the room stays neutral to warm-neutral; the warmth lives in the skin, on every skin tone, fair skin included. Never golden, orange, gray or blue. Don't name a film stock for color; models take it literally.
+- **Writing it for the model:** name one source, where it lands on the person, the hot spot and rim, how bright the space and the background are, and which lamps or windows stay out of frame. Put the gaze target on the side away from the light.
 
 ## Camera
 
-- **Lenses:** 35mm from close for candids, 50mm for variety, 85mm for portraits.
+- **Lenses:** the default is medium-format color film at 80mm: shallow, natural depth and fine grain. 35mm from close for a wider candid, 50mm for variety.
 - **Angle follows the beat:** before moments lean slightly high, looking down a little (intimate). After moments lean low, looking up a little (quiet stature, kept subtle). During moments stay mostly at eye level.
 - **Depth:** vary it across a batch: a clean frame, a sliver of soft foreground, a soft shoulder, or through glass.
-- **Finish:** full-frame, f/2 to f/2.8, ISO 800, fine grain, straight out of camera, no retouching.
-- **Default aspect ratio:** 3:2, with room on every side so it crops to 16:9 and 4:5.
+- **Finish:** fine film grain, the face sharpest, straight out of camera, no retouching.
+- **Default aspect ratio:** 3:2, with room on every side so it crops to 16:9 and 4:5. Crops center on the hero's face.
 
 ## Feel
 
-Candid and unposed, as if the photographer simply happened to be there. Editorial light, real moments. A close, off-center composition with real room around them; honest, warm and a little imperfect. Smiles are real: subtle and private, or a full laugh. Presenting is a conversation, not a gesture at a screen.
+Candid and unposed, as if the photographer simply happened to be there. Editorial light, real moments. A close, off-center composition with real room around them; honest, warm and a little imperfect. A moment, not a mood: something is at stake and the face shows it. Smiles are real: subtle and private, or a full laugh. Presenting is a conversation, not a gesture at a screen.
 
 ## Who we show
 
