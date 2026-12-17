@@ -26,10 +26,10 @@ People per beat: her alone with the idea; her plus 1 teammate, such as her manag
 
 ## How we look: 5 rules that hold in every beat
 
-1. **Light.** The professional: turn her face toward warm sun so it spotlights her. The idea: her slides sit in a soft Agency Azul and Ready Rose glow on Gallery Grey or Base Blue, never brighter than she is.
+1. **Light.** The professional: light her by accident: one real source plus the room’s own light, with the warmth in her skin and the room neutral. Her face falls from a lit side to a shadow side that never goes black, with no blown highlights, and she stays the brightest thing in the frame. The idea: her slides sit in a soft Agency Azul and Ready Rose glow on Gallery Grey or Base Blue, never brighter than she is.
 2. **Real.** The professional: catch her mid-work, the way a documentary photographer would. Nobody poses. The idea: every slide is one she could build today, from a real industry with plausible numbers. Never a mock-up.
 3. **One focus.** The professional: hold 1 hero with room to breathe, eye line on a third. The idea: show 1 idea per frame, 1 slide sharp and everything else soft.
-4. **Depth.** The professional: shoot from table height past a soft foreground object, so we feel in the room. The idea: her slides layer in depth and run past the frame edge, so the work feels bigger than the frame.
+4. **Depth.** The professional: the camera tells the story with them. Before the moment we sit slightly high and close, leaning in on their focus. During it we stay at eye level, the way a colleague in the room sees them, and after the win we drop slightly low for quiet stature. Every frame shoots past something real in the room, like a soft shoulder or glass, so we feel present. The idea: her slides layer in depth and run past the frame edge, so the work feels bigger than the frame.
 5. **Flow.** The professional: the idea moves from her to the screen, as part of the work. The idea: the product scaffolds it. AI shapes it, Smart Slides craft it, and teammates move it forward.
 
 ## Casting and wardrobe

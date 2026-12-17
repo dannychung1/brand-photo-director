@@ -46,7 +46,7 @@ These came from reviewing real images. Each one failed when it was ignored.
 - **Leave the laptop out unless it's part of the story.** A look between two people, a breath at the door, a walk to the meeting: write "hands free" and the engine drops every laptop line. Image models show off any prop they're given, held up like a sign.
 - **When a laptop is carried, it's an afterthought.** Tucked under one arm or held by its edge at their side, partly hidden. Never "against her hip" or held in front.
 - **Laptop state matches the frame.** Carried or tucked under an arm means closed. Open means the screen faces away, or is kept blank.
-- **Smiles are real.** Either subtle and private, or a full laugh at something real. Never a posed half-smile at the screen, and never two people beaming at once.
+- **Smiles are real.** Subtle and private, or one person's full laugh at something real. Never a posed half-smile at the screen, two people beaming at once or a reaction acted for the camera. In a pair, one laughs and the other holds back.
 - **No stock tropes.** No "happy at the laptop," no manager over a shoulder with both grinning at the screen. After a win, the release shows in the body: leaning back, a breath out, a look away from the screen.
 - **Presenting is a conversation.** Show the person talking with the room, the board or the client: seated and leaning in, answering a question. Not pointing at a screen or spreading both hands for the camera.
 

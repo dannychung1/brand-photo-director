@@ -63,8 +63,8 @@ The light is what makes these photographs, and the reason people look like thems
 ## Camera
 
 - **Lenses:** the default is medium-format color film at 80mm: shallow, natural depth and fine grain. 35mm from close for a wider candid, 50mm for variety.
-- **Angle follows the beat:** before moments lean slightly high, looking down a little (intimate). After moments lean low, looking up a little (quiet stature, kept subtle). During moments stay mostly at eye level.
-- **Depth:** vary it across a batch: a clean frame, a sliver of soft foreground, a soft shoulder, or through glass.
+- **The camera tells the story.** Before moments sit slightly high and close, looking down a little, leaning in on their focus. During moments stay at eye level, the way a colleague in the room sees them. After moments drop slightly low, looking up a little, for quiet stature, kept subtle.
+- **Depth:** every frame shoots past something real in the room: a sliver of soft foreground, a soft shoulder, or through glass. Vary which across a batch.
 - **Finish:** fine film grain, the face sharpest, straight out of camera, no retouching.
 - **Default aspect ratio:** 3:2, with room on every side so it crops to 16:9 and 4:5. Crops center on the hero's face.
 

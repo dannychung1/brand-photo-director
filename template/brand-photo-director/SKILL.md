@@ -112,7 +112,7 @@ What makes a good one, learned from reviewing real images:
 - **It's about work.** The deck, the meeting, the client, the team; never a lifestyle moment.
 - **The hands have a job.** On the table, rubbing the back of the neck, open and low mid-point. Never spread for the camera, counting on fingers, or on the chin or face.
 - **Leave the laptop out unless it's part of the story.** Carried, it hangs at the side by one hand, edge down, half hidden; never held up or hugged. Open, the camera sits beside or behind the person so the lid faces away.
-- **Smiles are real.** Subtle and private, or one person's full laugh. In a pair, one laughs and the other holds back.
+- **Smiles are real.** Subtle and private, or one person's full laugh at something real. Never a posed half-smile at the screen, two people beaming at once or a reaction acted for the camera. In a pair, one laughs and the other holds back.
 - **Presenting is a conversation.** Talking with the room; never pointing at a screen.
 - **Two people look like two people:** different heritage, age, build, hair and outfits.
 
