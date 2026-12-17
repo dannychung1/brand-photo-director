@@ -2,13 +2,14 @@
 
 This profile is the look: candid lifestyle photography of professionals at work. It works as is.
 
-**Your brand changes only what's in the `brand:` block.** You never have to edit this file: on the first run the skill asks for your website, builds the brand for you and saves it to Claude's memory (when memory is on). A team can fill the block in here instead, so everyone shares one brand. Name, colors, customers, cities and anything off-limits change. Places follow your customers' world. **Everything after the block is the photography direction, and it always holds, whatever the brand.**
+**Your brand changes only what's in the `brand:` block.** You never have to edit this file: on the first run the skill asks for your website, builds the brand for you and saves it to Claude's memory (when memory is on). A team can fill the block in here instead, so everyone shares one brand. Name, industry, colors, customers, cities and anything off-limits change. Places and moments follow your industry. **Everything after the block is the photography direction, and it always holds, whatever the brand.**
 
 Read this whole file before choosing anything, never a preview.
 
 ```
 brand:
   name:            # e.g. Acme
+  industry:        # the skill reads it from your website and says it back, e.g. fintech, hospital systems
   colors:          # 1–2 hex colors, e.g. #1B3A5C, #E8735A. Blank = neutral wardrobe
   roles:           # who your customers are, e.g. finance teams, nurses, founders
   cities:          # where your people work, e.g. Denver, Austin
@@ -85,7 +86,7 @@ Candid and unposed, as if the photographer simply happened to be there. Editoria
 ## Where we show them
 
 - **Places:** the office (a desk by the window, a small glass-walled meeting room, the boardroom, the kitchen bar), the home office, a café window table, coworking, hotel lobbies, and in transit (train, platform, airport gate, taxi, the street outside the client).
-- **Industries:** beyond the office, the work happens where the industry does: a warehouse mezzanine or loading dock, a construction site trailer, a hospital corridor or lab, an event venue before doors open, a game studio, a store's back room, a factory line office. Pick what fits the brand's customers; the person and the win stay the same.
+- **Industries:** beyond the office, the work happens where the industry does: a warehouse mezzanine or loading dock, a construction site trailer, a hospital corridor or lab, an event venue before doors open, a game studio, a store's back room, a factory line office. Pick what fits the brand's industry and customers; the person and the win stay the same.
 - **City size:** a mix of major cities, second cities and regional towns. On a street, name a real city's civic center and let it read through the architecture, paving and traffic, never a landmark at the center of the frame.
 - **Window views:** the building across the street, street trees, low-rise brick or water. A skyline only now and then, soft and secondary.
 
