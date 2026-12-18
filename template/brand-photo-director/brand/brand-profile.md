@@ -23,11 +23,12 @@ brand:
 Check every brief against these and the brand's `never show` before generating.
 
 - Every screen in frame is off or faces away, unless it's the blank product screen.
-- No readable text or logos on anything in focus; background signs only hint at a real place.
-- No paper, notebooks, cans or bottles; no phone in a hand; no hand on the chin or face. The desk is clear except what the moment names.
+- No readable text or logos on anything in focus, papers and drawings included; background signs only hint at a real place.
+- No phone in a hand; no hand on the chin or face. Lived in, not mess: the work in progress that belongs to this job (drawings, models, samples, tools) gives the place its context, and nothing is there that doesn't serve the story. Focus comes from light, leading lines, color, shape and contrast, never from an empty room.
 - To-go cups only in public places.
 - Plants only by a window, where light would keep them alive. Never a plant beside, framing or filling space around the person.
-- Plain materials (wood, concrete, brick, linen) over white walls. No art on the walls, no skyline unless asked.
+- Plain materials (wood, concrete, brick, linen) over white walls. No decorative art or skyline unless asked; work pinned up for the job is welcome.
+- The scene is physically real. Bodies are whole, each one rests on something you can see (a chair, a stool, the floor), and people, furniture, scale and perspective fit together the way a real room would.
 - Full bleed, no border.
 
 ## The story world
@@ -49,6 +50,8 @@ Professionals at their best, caught in the quiet moment just before, during or a
 The light is what makes these photographs, and the reason people look like themselves.
 
 - **The rule:** lit by accident. One real source in the scene (a window, a doorway, a shop window, a lamp, a stage key light) lands on the person, plus the ambient fill around them. It spotlights the person and their humanity; they're the brightest thing in the frame, however they show up: their face, their hands in a detail shot, their face on a video call.
+- **Hard light is welcome.** One hard, narrow source (a shaft, a slot, a doorway) can carry the picture, and the room may go genuinely dim outside it, as long as the person stays the brightest thing and their face stays readable. This is for close and mid shots only.
+- **Wide shots keep the room's own light.** In a wide, the room keeps its working light (overheads, windows at the far end) and stays readable, only a stop or two darker than the subjects. Nothing falls into black, and people in the background are visibly working, not lurking. Never a spotlight on a stage.
 - **On the face:** warmth in the skin. Real dynamic range: a lit side and a shadow side, with the fall-off across the face visible. The shadow side stays readable, never black; no highlight blows out. A small, uneven hot spot (a cheek, an ear, the side of the neck) and a soft rim along the hair or shoulder. The target sits between "clean and natural" and "a touch overcooked": uneven is what makes it feel real.
 - **The space:** a step darker than the person, the background dimmer still. Mid to darker overall, but low-key only when the moment calls for it, never as a default.
 - **Red flags:** high-key and evenly lit (stock); a golden or orange wash (cliché); a shadow side crushed to black; a blown highlight; a rim you notice before the face; a lamp or window in frame brighter than the face.
@@ -63,15 +66,16 @@ The light is what makes these photographs, and the reason people look like thems
 
 ## Camera
 
-- **Lenses:** the default is medium-format color film at 80mm: shallow, natural depth and fine grain. 35mm from close for a wider candid, 50mm for variety.
-- **The camera tells the story.** Before moments sit slightly high and close, looking down a little, leaning in on their focus. During moments stay at eye level, the way a colleague in the room sees them. After moments drop slightly low, looking up a little, for quiet stature, kept subtle.
-- **Depth:** every frame shoots past something real in the room: a sliver of soft foreground, a soft shoulder, or through glass. Vary which across a batch.
+- **Three frames per story:** detail (the working hand and what it acts on fill the picture, the face soft or partly out of frame), mid (chest-up, with room around) and wide (the place fills the picture). Describe what fills the frame, never the lens; models ignore lens and distance.
+- **The camera tells the story.** Before: we look down at them a little, from close, leaning in on their focus. During: their eyes are level with ours, the way a colleague in the room sees them. After: we look up at them a little, for quiet stature, kept subtle.
+- **When two people look at each other,** the camera sits to the side of that look, never behind the person being looked at, so we see both profiles or one face at three-quarters, with the eye line crossing the frame. Nobody looks into the lens.
+- **Depth, if it fits:** a real object close to us along one edge, soft and out of focus: a table edge, a shoulder, glass. Ask for it when the scene has one; models often skip it, and that's not a fail.
 - **Finish:** fine film grain, the face sharpest, straight out of camera, no retouching.
 - **Default aspect ratio:** 3:2, with room on every side so it crops to 16:9 and 4:5. Crops center on the hero's face.
 
 ## Feel
 
-Candid and unposed, as if the photographer simply happened to be there. Editorial light, real moments. A close, off-center composition with real room around them; honest, warm and a little imperfect. A moment, not a mood: something is at stake and the face shows it. Smiles are real: subtle and private, or a full laugh. Presenting is a conversation, not a gesture at a screen.
+Documentary and unposed, as if the photographer were embedded with the team. Nothing arranged, never polished or staged. Editorial light, real moments. A close, off-center composition with real room around them; honest, warm and a little imperfect. A moment, not a mood: something is at stake and the face shows it. Smiles are real: subtle and private, or a full laugh. Presenting is a conversation, not a gesture at a screen.
 
 ## Who we show
 

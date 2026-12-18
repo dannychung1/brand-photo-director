@@ -8,6 +8,8 @@ The story moments the skill draws from. Each one is a single frame a camera coul
 
 Every moment names a work action you can see in that place, and where the eyes go. Stages: Early, Mid, Senior, Exec.
 
+**Every moment lands on a win.** Small and real: the light landing where they wanted, the client nodding, the number finally adding up. Never just someone working. The win can sit before the moment (about to land), during it (landing now) or after it (just landed), so a batch doesn't feel samey. This holds for every new moment, including follow-ups later in the chat.
+
 These 80 ship with the skill, so it works as is. The skill also writes a fresh moment for each brief in the same form, so it isn't limited to this list. To make the library yours, add or replace rows; approved new moments go through `moments-inbox.md` first.
 
 | Place | The frame | Eyes on | Beat | Stage |
