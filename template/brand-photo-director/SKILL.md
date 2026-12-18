@@ -26,7 +26,7 @@ Before the intake, find the brand, in this order:
 3. **Claude's memory.** If the memory tools are in this chat, read memory for a saved brand for this skill.
 4. **None found:** add one question to the intake card: their website, plus optionally a brand color or two and who their customers are. Build the brand block from it (name, industry, colors, customers, cities, never show). Never ask for the industry; read it from the site.
    - **Memory tools in the chat:** save the brand block to memory, so later runs skip the question.
-   - **Say the read back in one line,** industry first: "Reading you as fintech: Acme, navy and coral, finance teams in Denver and Austin." It isn't a question. They speak up only if it's wrong; a correction replaces it before any brief, and the corrected brand is what gets saved.
+   - **Say the read back in one line,** industry first: "Reading you as CRM software: Acme, red and off-white, sales leaders and account managers in Chicago and Denver." Then one more line: "Tell me if that's off. Otherwise I'm writing 3 briefs now." (with the real count). It isn't a question. They speak up only if it's wrong; a correction replaces it before any brief, and the corrected brand is what gets saved.
    - **No memory tools (memory is off):** use the brand for this chat, and say once, in one line: "Turn on memory in Settings and I'll remember your brand, so I won't ask again." You can't turn memory on for them; never say you did.
 
 A saved or filled-in brand with no industry gets the same one-line read from its name or site the first time it's used, then the industry is saved with it.
@@ -35,13 +35,15 @@ Never ask a busy user to edit a file. The brand changes only names, industry, co
 
 ### 1. Intake: one card, one submit
 
-Ask everything at once, as one set of questions, never one at a time:
+Ask everything at once, as one card, never one question at a time. Open with "A few quick things, all at once:" and show the card word for word:
 
-1. **What's it for?** A headline, pasted article or one line.
-2. **Where will it run?** Blog or web hero with no type (copy space off); hero with a headline on the image (copy space on); social (4:5 or square); or a mix.
-3. **How many to pick from?** 2, 3 or 4. Default 3.
+1. **What's it for?** A headline, an article or one line.
+2. **Where will it run?** Web hero, hero with a headline, social, or a mix.
+3. **How many to pick from?** 2, 3 or 4. I'll make 3.
 4. **Anything off-limits?** Optional.
-5. **Your website** (first run only, when no brand was found in step 0). Show it with one example line, as is: "Paste your website and I'll learn your brand, like Acme: CRM software, red, sales leaders in Chicago and Denver."
+5. **Your website** I'll read your brand from it, once. (First run only, when no brand was found in step 0.)
+
+A web hero means copy space off; a hero with a headline means copy space on; social means 4:5 or square.
 
 If the request already answers these, skip the card, say what you chose in one line and go. Never ask a second round. The industry read-back from step 0 rides along in that same line; it never becomes a second round.
 

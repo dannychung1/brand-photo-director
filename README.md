@@ -16,9 +16,13 @@ Directed by [Danny Chung](https://dannymade.com), built with Claude.
 
 Paste your website. The skill reads your brand and says it back in one line. You only answer if it got something wrong.
 
-![Example brand setup for Acme, a made-up CRM company: from acme.com the skill reads the industry (CRM software), colors (Acme Red and off-white), customers (sales leaders and account managers), cities (Chicago and Denver) and what never to show (headsets and call-center floors)](docs/brand-setup.png)
+![What you see in Claude: you ask for photos of a sales lead heading into a client pitch. Claude asks five quick questions on one card, ending with your website. You answer in one line with acme.com. Claude reads the brand back: CRM software, red and off-white, sales leaders and account managers in Chicago and Denver, and starts writing 3 briefs. Acme is a made-up brand.](docs/brand-setup.png)
 
 It saves the brand to Claude's memory, so you do this once. Your industry decides the places and the work in every photo: a CRM brand gets client meetings and pipeline reviews, a hospital gets ward rounds and the lab.
+
+Shortcut: type /brand-photo-director to start it directly.
+
+![The Claude message box with /brand typed and brand-photo-director in the list](docs/slash-shortcut.png)
 
 ---
 
