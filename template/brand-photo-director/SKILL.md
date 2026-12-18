@@ -26,7 +26,7 @@ Before the intake, find the brand, in this order:
 3. **Claude's memory.** If the memory tools are in this chat, read memory for a saved brand for this skill.
 4. **None found:** add one question to the intake card: their website, plus optionally a brand color or two and who their customers are. Build the brand block from it (name, industry, colors, customers, cities, never show). Never ask for the industry; read it from the site.
    - **Memory tools in the chat:** save the brand block to memory, so later runs skip the question.
-   - **Say the read back in one line,** industry first: "Reading you as CRM software: Acme, red and off-white, sales leaders and account managers in Chicago and Denver." Then one more line: "Tell me if that's off. Otherwise I'm writing 3 briefs now." (with the real count). It isn't a question. They speak up only if it's wrong; a correction replaces it before any brief, and the corrected brand is what gets saved.
+   - **Say the read back in one line,** industry first: "Reading you as CRM software: Acme, red and off-white, sales leaders and account managers in Chicago and Denver." Then one more line: "Tell me if that's off. Otherwise I'm writing 3 briefs now." (with the real count). It isn't a question. **Give the read-back its own line, never inside a question.** If you read the brand before the intake card (they gave the website up front, or it was saved), the read-back comes first, on its own line, ending "Tell me if that's off.", and the card follows it. If the website comes in on the card, the read-back comes right after their answer. They speak up only if it's wrong; a correction replaces it before any brief, and the corrected brand is what gets saved.
    - **No memory tools (memory is off):** use the brand for this chat, and say once, in one line: "Turn on memory in Settings and I'll remember your brand, so I won't ask again." You can't turn memory on for them; never say you did.
 
 A saved or filled-in brand with no industry gets the same one-line read from its name or site the first time it's used, then the industry is saved with it.
@@ -45,7 +45,7 @@ Ask everything at once, as one card, never one question at a time. Open with "A 
 
 A web hero means copy space off; a hero with a headline means copy space on; social means 4:5 or square.
 
-If the request already answers these, skip the card, say what you chose in one line and go. Never ask a second round. The industry read-back from step 0 rides along in that same line; it never becomes a second round.
+If the request already answers these, skip the card, say what you chose in one line and go. Never ask a second round. The read-back from step 0 still goes first, on its own line; it never becomes a second round.
 
 ### 2. Read the headline's feeling, then choose
 
@@ -71,7 +71,12 @@ Follow `references/brief-format.md` exactly. Check every brief against the profi
 - **Figma connected:** use it; follow `references/figma.md`. It's the tested path.
 - **No Figma, one other image tool:** say which one and go. **Several:** ask once which.
 - **Never switch tools on your own,** and never use a deck or design-doc tool to make photos.
-- **Out of credits:** stop cleanly. Say how many images were made, which passed, and when credits reset if the tool says. Give the remaining briefs to paste anywhere.
+- **Out of credits or over a limit:** on the first such error from any image tool, stop. Don't try the next image, or another model on the same tool. Tell the person right away, in one line, like "Figma is out of AI credits, so I've stopped. Here's how to keep going." Say how many images were made and which passed. Then offer the ways forward, in this order:
+  1. **Paste and go:** one clean prompt per photo, each in its own copy block, ready for Gemini, ChatGPT or any image model. Only the prompt, nothing around it. Ask them to paste each image back here so you can review it.
+  2. **Another connected image tool:** name it, and use it only if they say so.
+  3. **Wait:** if the tool gives a reset date, say it.
+
+  Never end on the error alone.
 
 ### 5. Review every image, retry once
 

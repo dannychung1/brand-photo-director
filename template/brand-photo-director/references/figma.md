@@ -15,7 +15,7 @@ Use the Figma connector's tools. Tool names change over time, so check the conne
 
 ## Out of credits
 
-Figma returns an error when the plan's AI credits run out. Stop, say when they reset, and hand over the remaining briefs to paste into any image tool.
+Figma returns an error when the plan's AI credits run out. Stop at the first one and follow "Out of credits or over a limit" in SKILL.md step 4: say so in one line, then give one copy-ready prompt per photo for any image model, and the reset date if Figma gives one.
 
 ## Cleaning up
 
