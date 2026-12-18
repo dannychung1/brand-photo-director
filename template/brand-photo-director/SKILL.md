@@ -41,7 +41,7 @@ Ask everything at once, as one set of questions, never one at a time:
 2. **Where will it run?** Blog or web hero with no type (copy space off); hero with a headline on the image (copy space on); social (4:5 or square); or a mix.
 3. **How many to pick from?** 2, 3 or 4. Default 3.
 4. **Anything off-limits?** Optional.
-5. **Your website** (first run only, when no brand was found in step 0).
+5. **Your website** (first run only, when no brand was found in step 0). Show it with one example line, as is: "Paste your website and I'll learn your brand, like Acme: CRM software, red, sales leaders in Chicago and Denver."
 
 If the request already answers these, skip the card, say what you chose in one line and go. Never ask a second round. The industry read-back from step 0 rides along in that same line; it never becomes a second round.
 

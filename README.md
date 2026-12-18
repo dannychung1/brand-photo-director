@@ -2,17 +2,23 @@
 
 **Un-slop your brand photography.**
 
-Get candid lifestyle photography for your B2B brand, capturing winning moments at work.
+A Claude skill that art-directs on-brand AI photography, from a plain brief to reviewed images. It makes candid lifestyle photos of people at work, for B2B brands.
 
-Tell professional stories where **the wins always belong to a real person and the product was merely what made it possible.** Every frame is an idea landing with technology as support.
-
-A Claude skill that art-directs on-brand AI photography, from a plain brief to reviewed images.
+Every frame is a real person's win. The product is what made it possible, never the subject.
 
 ![A mosaic of six images made with the skill, each a moment from a working day: working on a café terrace in late sun, walking to a meeting, hands mid-thought on a sofa, reading a screen together, presenting on stage, the final point in the boardroom](docs/gallery/hero-mosaic.jpg)
 
-Built to remove the tells of AI slop: airbrushed faces, posed smiles, the same latte, the same skyline. This skill writes original photo briefs, the kind a great art director gives a photographer. Then it reviews every image against that direction and sharpens the brief for the next round.
+Built to remove the tells of AI slop: airbrushed faces, posed smiles, the same latte, the same skyline. The skill writes the kind of brief a good art director gives a photographer. Then it reviews every image against that direction and sharpens the brief for the next round.
 
 Directed by [Danny Chung](https://dannymade.com), built with Claude.
+
+## Your brand, from one link
+
+Paste your website. The skill reads your brand and says it back in one line. You only answer if it got something wrong.
+
+![Example brand setup for Acme, a made-up CRM company: from acme.com the skill reads the industry (CRM software), colors (Acme Red and off-white), customers (sales leaders and account managers), cities (Chicago and Denver) and what never to show (headsets and call-center floors)](docs/brand-setup.png)
+
+It saves the brand to Claude's memory, so you do this once. Your industry decides the places and the work in every photo: a CRM brand gets client meetings and pipeline reviews, a hospital gets ward rounds and the lab.
 
 ---
 
@@ -58,42 +64,34 @@ You need a Claude plan that supports custom skills.
 2. **Connect Figma (recommended).** On the same Plugins page, add the Figma connector. The skill uses Figma first when several image tools are connected. This lets the skill make the images and review them in one go, with no copy and paste. Images use your Figma plan's AI credits.
 3. **Ask for an image.** *"I need three images of a sales lead heading into a client pitch, for a slide with a headline."*
 
-No Figma connector? It still works. The skill writes the brief, you paste it into ChatGPT, Gemini or any image tool, then share the image back for review.
+No Figma connector? It still works. The skill writes the brief, you paste it into any image tool, then share the image back for review.
 
 ## Make it your brand
 
-It works out of the box with the look you see here. To customize it for your brand, pick one:
+It works out of the box with the look you see here. To make it yours, pick one:
 
-- **Just tell it.** Start your request with your brand: name, colors, who you serve, cities. *"We're Northwind, a payroll tool for restaurants. Our colors are deep green and cream."* The skill adapts the casting, places and wardrobe for that batch.
+- **Paste your website.** The skill builds your brand from it on the first run and says it back, like the Acme example above.
+- **Just tell it.** Start your request with your brand. *"We're Acme, a CRM for sales teams. Our color is red."* The skill adapts the casting, places and wardrobe for that batch.
 - **Set it once in a Claude Project.** Put the same brand notes in a Project's instructions. Every chat in that Project uses them. This is the best route for a team.
-- **Edit the files.** For full control, open `brand/brand-profile.md` (fill in the `brand:` block at the top) and `brand/moments.md` (the story moments), then zip the folder and upload it again.
+- **Edit the files.** For full control, fill in the `brand:` block at the top of `brand/brand-profile.md`, then zip the folder and upload it again.
 
-  The `brand:` block, filled in for a made-up brand:
+  The `brand:` block, filled in for Acme:
 
   ```
   brand:
-    name:            Northwind
-    colors:          #1F4D3A, #F2E8D5
-    roles:           restaurant owners, ops managers
-    cities:          Chicago, Austin
-    never show:      fine dining, white tablecloths
+    name:            Acme
+    industry:        CRM software
+    colors:          #D7263D, #F4F1EC
+    roles:           sales leaders, account managers
+    cities:          Chicago, Denver
+    never show:      headsets, call-center floors
   ```
 
-The template ships with 80 story moments, a starter set that covers most B2B brands: office, home, café, coworking, hotels and travel, plus logistics, construction, healthcare, events, gaming, finance, retail, hospitality, manufacturing, education, real estate, energy and more, before, during and after the win. The skill also writes new moments for each brief. Want more variety, or moments closer to your world? Add your own rows to `moments.md`, or ask Claude to write ten more for your brand and paste them in.
-
-## The worked example: Beautiful.ai
-
-`examples/beautifulai` is a complete version built for the Beautiful.ai brand, with a code engine that makes the casting and story choices, about 400 story moments, and the brand's full checklist. It also powers a web-based builder anyone can use with no setup: [Image prompt builder](https://guides.dannymade.com/beautifulai/prompt-builder.html).
-
-| | Builder | Skill |
-|---|---|---|
-| For | Anyone on the team | Art directors and designers |
-| Needs | A browser | Claude, plus an image tool |
-| Does | Writes one brief from a short form | Plans a batch, generates, reviews, grows the library |
+The skill writes a new moment for every photo, set in your industry. It also ships with 80 starter moments as a fallback: office, home, café, coworking, hotels and travel, plus logistics, construction, healthcare, events, gaming, finance, retail, hospitality, manufacturing, education, real estate, energy and more. Want your own? Add rows to `brand/moments.md`.
 
 ## Gallery
 
-Made with the Beautiful.ai example and reviewed against its checklist. No retouching, with one exception: the slide on stage (row 3, left) was composited in, since image models can't render a real slide.
+Made with the skill's photo rules and reviewed against its checklist. No retouching, with one exception: the slide on stage (row 3, left) was composited in, since image models can't render a real slide.
 
 | | |
 |---|---|
@@ -119,14 +117,9 @@ Three things testing proved, useful for any image you ask for:
 
 ```
 template/brand-photo-director/   the skill, ready to use or make your own
-examples/beautifulai/            the full Beautiful.ai version
-docs/                            gallery and before/after
+docs/                            images for this page
 dist/                            the skill zip, also attached to each release
 ```
-
-## Disclaimer
-
-The Beautiful.ai example is a portfolio concept by Danny Chung, built from brand guidelines he led as a creative director there. It is not an official Beautiful.ai tool and isn't affiliated with or endorsed by Beautiful.ai. All images are AI-generated; the people in them aren't real.
 
 ## License
 
