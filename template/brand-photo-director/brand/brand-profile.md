@@ -49,12 +49,13 @@ Professionals at their best, caught in the quiet moment just before, during or a
 
 The light is what makes these photographs, and the reason people look like themselves.
 
-- **The rule:** lit by accident. One real source in the scene (a window, a doorway, a shop window, a lamp, a stage key light) lands on the person, plus the ambient fill around them. It spotlights the person and their humanity; they're the brightest thing in the frame, however they show up: their face, their hands in a detail shot, their face on a video call.
-- **Hard light is welcome.** One hard, narrow source (a shaft, a slot, a doorway) can carry the picture, and the room may go genuinely dim outside it, as long as the person stays the brightest thing and their face stays readable. This is for close and mid shots only.
+- **The rule:** light fits the beat and the place, hard or soft. It's lit by accident: real light in the scene (a window, a doorway, a shop window, an overcast sky, light bouncing off a wall or floor, a lamp, a stage key light) lands on the person, plus the ambient fill around them. The subject, or the detail that matters, always sits in directional light: side, rake, rim or back. Never flat. It spotlights the person and their humanity; they're the brightest thing in the frame, however they show up: their face, their hands in a detail shot, their face on a video call.
+- **Hard light when the place has it.** One hard, narrow source (a shaft of sun, a slot, a doorway) can carry the picture, and the room may go genuinely dim outside it, as long as the person stays the brightest thing and their face stays readable. This is for close and mid shots only.
+- **Soft light when the place explains it.** An overcast day, or daylight bouncing into a loading dock or off a pale floor. Soft light needs that reason in the scene, and it still comes from one side and shapes the face. Never even, never from everywhere.
 - **Wide shots keep the room's own light.** In a wide, the room keeps its working light (overheads, windows at the far end) and stays readable, only a stop or two darker than the subjects. Nothing falls into black, and people in the background are visibly working, not lurking. Never a spotlight on a stage.
-- **On the face:** warmth in the skin. Real dynamic range: a lit side and a shadow side, with the fall-off across the face visible. The shadow side stays readable, never black; no highlight blows out. A small, uneven hot spot (a cheek, an ear, the side of the neck) and a soft rim along the hair or shoulder. The target sits between "clean and natural" and "a touch overcooked": uneven is what makes it feel real.
+- **On the face:** warmth in the skin. Real dynamic range: a lit side and a shadow side, with the fall-off across the face visible. The shadow side stays readable, never black; no highlight blows out. In hard light, a small, uneven hot spot (a cheek, an ear, the side of the neck) and a soft rim along the hair or shoulder; in soft light, a gentle fall-off and a soft edge instead. The target sits between "clean and natural" and "a touch overcooked": uneven is what makes it feel real.
 - **The space:** a step darker than the person, the background dimmer still. Mid to darker overall, but low-key only when the moment calls for it, never as a default.
-- **Red flags:** high-key and evenly lit (stock); a golden or orange wash (cliché); a shadow side crushed to black; a blown highlight; a rim you notice before the face; a lamp or window in frame brighter than the face.
+- **Red flags:** flat light with no direction; high-key and evenly lit (stock); a golden or orange wash (cliché); a shadow side crushed to black; a blown highlight; a rim you notice before the face; a lamp or window in frame brighter than the face.
 - **By time of day** (the time sets the light, never a single look):
   - *Morning:* clean, cool-neutral daylight low from one side, a crisp edge on the face.
   - *Midday:* the space clearly in shadow; one bright shaft or doorway of daylight finds the person. No window in frame.
@@ -62,7 +63,7 @@ The light is what makes these photographs, and the reason people look like thems
   - *Dusk and evening:* a lamp or shop window on the near side of the face, the far side cool.
   - *Underground or transit:* the overhead or platform light, one pool on the person.
 - **Color:** the room stays neutral to warm-neutral; the warmth lives in the skin, on every skin tone, fair skin included. Never golden, orange, gray or blue. Don't name a film stock for color; models take it literally.
-- **Writing it for the model:** name one source, where it lands on the person, the hot spot and rim, how bright the space and the background are, and which lamps or windows stay out of frame. Put the gaze target on the side away from the light.
+- **Writing it for the model:** name the real source and why it's there, hard or soft, the side it comes from, where it lands on the person, the hot spot and rim (hard) or the fall-off (soft), how bright the space and the background are, and which lamps or windows stay out of frame. Put the gaze target on the side away from the light.
 
 ## Camera
 
@@ -99,6 +100,7 @@ Documentary and unposed, as if the photographer were embedded with the team. Not
 - **Neutrals:** charcoal, soft black, deep olive, dark navy for outer layers; camel, oatmeal, cream, stone and warm grey underneath.
 - **Brand color:** only on the hero, as a quiet, muted tint or shade of a brand color, often a shirt or knit glimpsed under a darker layer. Never bright, never the whole outfit. With no `colors` set, the hero wears neutrals too.
 - **Fabric:** real, lived in, no logos.
+- **No repeats across a batch:** no two people wear the same outer-layer color or the same kind of top. Two open overshirts in different colors still read as the same jacket. Mix the kinds: a blazer, a knit, a shirt alone, an overshirt, a coat.
 
 ## Devices
 

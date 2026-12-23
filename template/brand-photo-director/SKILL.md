@@ -37,11 +37,13 @@ Never ask a busy user to edit a file. The brand changes only names, industry, co
 
 Ask everything at once, as one card, never one question at a time. Open with "A few quick things, all at once:" and show the card word for word:
 
-1. **What's it for?** A headline, an article or one line.
-2. **Where will it run?** Web hero, hero with a headline, social, or a mix.
-3. **How many stories?** Each comes as 3 shots: detail, mid and wide. I'll make 1.
-4. **Anything off-limits?** Optional.
-5. **Your website** I'll read your brand from it, once. (First run only, when no brand was found in step 0.)
+1. **Your website.** I'll read your brand from it, once. (First run only, when no brand was found in step 0. It goes first because it picks the brand; leave it off when a brand was found.)
+2. **What's it for?** A headline, an article or one line.
+3. **Where will it run?** Web hero, hero with a headline, social, or a mix.
+4. **How many stories?** Each comes as 3 shots: detail, mid and wide. I'll make 1.
+5. **Anything off-limits?** Optional.
+
+If an answer lands in the wrong field, read it by what it says, not where it sits: a web address anywhere is the website.
 
 A web hero means copy space off; a hero with a headline means copy space on; social means 4:5 or square.
 
@@ -60,7 +62,7 @@ Then choose for each image from the brand profile, spread across the batch so no
 - **The moment:** write a fresh one for each image, set in the brand's industry: its places and the work you can see there (see "Writing a new moment"). `brand/moments.md` is only the fallback, for a brief with nothing to go on.
 - **The beat:** before the win, during the work, or after the win.
 - **Three frames:** every story is made detail, mid and wide, from the same brief with only the Frame line changed (see `references/brief-format.md`). Make more stories only when they ask; each one costs 3 images.
-- **Wardrobe:** from the profile's palette; brand color only as a small, muted tint.
+- **Wardrobe:** from the profile's palette; brand color only as a small, muted tint. Across the batch, a different outer-layer color and a different kind of top for every person.
 
 ### 3. Write the brief
 
@@ -69,10 +71,17 @@ Follow `references/brief-format.md` exactly. Every brief places each person in t
 ### 4. Show the plan and the cost, then generate
 
 - **Say what you're making** in one short plain line per story, as you start: who, where and the moment, then "A · Detail, B · Mid, C · Wide". For example: "A lighting designer in his studio, nudging a shading fin as the light lands. A · Detail, B · Mid, C · Wide." No brief text, no lists. Keep going without waiting; if they correct a line, fix that brief before its images run.
-- **Say what it will cost** in one line before the first generation: 6 generations per story (3 shots on two models) and, where the tool shows it, the credits. This costs about double a single-model run. Go without waiting unless the person asked to approve costs.
-- **Figma connected:** use it; follow `references/figma.md`. It's the tested path.
-- **No Figma, one other image tool:** say which one and go. **Several:** ask once which.
-- **Never switch tools on your own,** and never use a deck or design-doc tool to make photos.
+- **Say what it will cost** in one line before the first generation: 6 generations per story (3 shots on two models), or 3 when only one model can run, and, where the tool shows it, the credits. Two models cost about double a single-model run. Go without waiting unless the person asked to approve costs.
+- **Figma connected:** use it first; follow `references/figma.md`. It's the tested path.
+- **Higgsfield connected:** the backup, and the first choice when Figma isn't connected; follow `references/higgsfield.md`.
+- **The first image is the test, silently.** Make the first story's B · Mid on the first model and look at it at full size before making anything else. Don't mention the test or count it as an extra.
+  - **A real photograph:** it stays in the batch as that shot; carry on with the rest.
+  - **A drawing, cartoon, painting or 3D render:** stop using that tool for this run. Don't reword the brief or try another model on the same tool; the tool is the problem, not the brief.
+  - **Higgsfield connected:** move the whole run there on your own, and say so in one line ("Figma's image tool is drawing instead of photographing today, so I'm making these on Higgsfield."). Its first image is the test too.
+  - **Nothing else connected:** say so in one line ("Figma's image tool is drawing instead of photographing today, so I've stopped after one test image."), then hand back every brief as **Paste and go** (below), for the image tool's own app, the Gemini app or Firefly, and ask them to paste the results back here for review.
+- **Neither Figma nor Higgsfield, one other image tool:** say which one and go. **Several:** ask once which.
+- **Switch tools on your own only for a drawn test image,** and only to Higgsfield. Otherwise never switch, and never use a deck or design-doc tool to make photos.
+- **A model the plan doesn't include:** if the tool refuses the second model because of the person's plan, run every shot on the model that works and say so in one line ("Your Higgsfield plan doesn't include GPT Image, so these are all on Nano Banana."). Never open an upgrade or plan offer; that's their call.
 - **Out of credits or over a limit:** on the first such error from any image tool, stop. Don't try the next image, or another model on the same tool. Tell the person right away, in one line, like "Figma is out of AI credits, so I've stopped. Here's how to keep going." Say how many images were made and which passed. Then offer the ways forward, in this order:
   1. **Paste and go:** one clean prompt per shot, each in its own copy block labeled like the board (A · Detail, B · Mid, C · Wide, or 1A, 1B and so on), grouped by story, ready for Gemini, ChatGPT or any image model. Only the prompt, nothing around it. Ask them to paste each image back here so you can review it.
   2. **Another connected image tool:** name it, and use it only if they say so.
@@ -82,7 +91,7 @@ Follow `references/brief-format.md` exactly. Every brief places each person in t
 
 ### 5. Review every image, retry once
 
-Look at each image at full size, then run `references/review-checklist.md`. If you can't see an image, say so; never call it reviewed.
+Look at each image at full size, then run `references/review-checklist.md`. If you can't see an image, say so; never call it reviewed. When a tool's images can't be opened at full size from the chat, as with Higgsfield in some setups, put them on the board marked "Not checked at full size" and ask the person to look; they're the final check.
 
 - **Pass:** it goes on the board.
 - **Fail:** fix the brief with the exact change the review names and regenerate **once, automatically**. A failure the brief can't fix (a faint logo, a stray sign) is quicker to clean up by hand: say so instead of rerunning.
@@ -95,6 +104,7 @@ Be strict: you wrote the brief, so it's easy to see what you asked for instead o
 - **The board.** Publish one page in the side panel that works like a plain photo library: a grid of the passing images, grouped by story. Hover to select or download one; select several to download them as one zip or compare them side by side; click for full screen and actual size. No favorites or albums.
 - **Background stays optional.** A small info button per image shows why it passed, what was fixed along the way, the brief (collapsed) and a link to the image in Figma.
 - **Every new version lands on the same board,** never a new page or tab.
+- **When the run moved to Higgsfield,** its images stay in the person's Higgsfield history, and that's the record; say so in the reply. Higgsfield images can't be placed into Figma from here.
 - **Figma holds the full record:** one new file per chat, one section per story, and one row per shot, labeled like the board (A · Detail, B · Mid, C · Wide, or 1A, 1B and so on). Each row runs left to right: the failed tries, then the image that passed, each labelled with its exact model. Beside each image, its notes: the brief, the verdict, why it passed or failed, and what was fixed. It teaches non-designers what makes a good image and lets anyone pick the work back up. The board stays clean; Figma keeps everything.
 - **Each story's 3 shots sit side by side** on the board, labeled "A · Detail", "B · Mid" and "C · Wide". With more than one story, number them: 1A, 1B, 1C, then 2A, 2B, 2C, so a label never points at two frames.
 - **The chat reply** is a line or two: how many passed, and the specs (size, ratio, format).

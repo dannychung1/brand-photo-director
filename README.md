@@ -49,7 +49,7 @@ The letters make changes quick: *"B, but tighter."*
 You need a Claude plan that supports custom skills.
 
 1. **Add the skill.** Download `brand-photo-director.zip` from the [latest release](../../releases/latest). In Claude, open **Plugins** in the left sidebar, choose **Add → Upload plugin** and pick the zip. Leave it zipped.
-2. **Connect Figma (recommended).** Add the Figma connector on the same page. The skill then makes and reviews images in one go, using your Figma plan's AI credits. Without it, the skill hands you each prompt to paste into any image tool, then reviews what you paste back.
+2. **Connect Figma (recommended).** Add the Figma connector on the same page. The skill then makes and reviews images in one go, using your Figma plan's AI credits. Add Higgsfield too as a backup: if Figma's image tool draws instead of photographing, the skill moves the run there on its own. Without either, the skill hands you each prompt to paste into any image tool, then reviews what you paste back.
 3. **Start.** Ask in plain words:
 
    ![The Claude message box with a request typed: Please make me an image of a sales lead heading into a client pitch, for a slide with a headline.](docs/ask-in-words.png)

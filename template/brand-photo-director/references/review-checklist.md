@@ -7,7 +7,7 @@ Be strict. A person signs off on every image before it's used. Every new failure
 ## What decides the pass
 
 1. **It's a moment, not a mood.** It shows what just happened or what's about to, and the face shows something at stake. Fail a blankly satisfied look into the middle distance, however good the light.
-2. **Realism and expression.** The expression is believable and the image feels filmic, like a real photograph. This can fail a technically correct image. A light rule applied too literally is a note, not a fail, when the face stays readable and nothing is blown out.
+2. **Realism and expression.** Fail any drawing, cartoon, painting or render outright, and stop the run (SKILL.md step 4). The expression is believable and the image feels filmic, like a real photograph. This can fail a technically correct image. A light rule applied too literally is a note, not a fail, when the face stays readable and nothing is blown out.
 3. **It pays off the headline.** The feeling named at intake reads at a glance in the pose.
 4. **No look into the lens.** Fail any face looking at the camera.
 
@@ -23,11 +23,11 @@ Be strict. A person signs off on every image before it's used. Every new failure
 
 ## The light
 
-12. **Lit by accident.** One real source plus ambient fill, landing on the person. The face is the brightest thing in the frame, with real dynamic range: a lit side and a shadow side that stays readable.
-13. **Red flags, fail:** high-key and evenly lit (reads as stock); a golden or orange wash (cliché); a shadow side crushed to black; a skin highlight blown to white; a rim or hot spot you notice before the face; a lamp or window in frame brighter than the face; a sun disc, lens flare or ring-light catchlights.
+12. **The light comes from somewhere and shapes the subject.** Hard or soft, it fits the beat and the place; soft light has a reason in the scene, like an overcast sky or bounce off a wall or floor. The subject, or the detail that matters, sits in directional light (side, rake, rim or back) and is the brightest thing in the frame, with a lit side and a shadow side that stays readable. If it's flat, it fails.
+13. **Red flags, fail:** flat light with no direction; high-key and evenly lit (reads as stock); a golden or orange wash (cliché); a shadow side crushed to black; a skin highlight blown to white; a rim or hot spot you notice before the face; a lamp or window in frame brighter than the face; a sun disc, lens flare or ring-light catchlights.
 14. **Judge light by the face, not the frame's color.** A cool industrial space can pass when the light is motivated and the face has range.
 15. **Grade.** The room neutral to warm-neutral; warmth in the skin. Never cool-blue, orange or golden.
-16. **Low-key is allowed in close and mid shots:** one hard source and a genuinely dim room pass when the face stays clearly lit, with a catchlight. Fail a murky or crushed face.
+16. **Low-key is allowed in close and mid shots:** a hard source and a genuinely dim room pass when the face stays clearly lit, with a catchlight. Fail a murky or crushed face.
 17. **Wide shots stay readable.** Fail a wide where the room drops to black, or where background people sit in darkness or do nothing.
 
 ## The scene
@@ -42,7 +42,7 @@ Be strict. A person signs off on every image before it's used. Every new failure
 25. **Plain where it should be.** Fail undefined objects or clutter in the shadows, on the floor, under desks and tables or in the gaps between furniture. Fail anything arranged as a still life, props repeated down a row, or furniture with no end that runs into the background. In a wide, the floor and the gaps stay plain.
 26. **Nothing out of place.** No cup on a walking or elevator shot; to-go cups only in public places. No notebooks, pens or laptops in an audience.
 27. **Reflections** pass when real; fail only doubled or physically wrong ones.
-28. **Wardrobe and color.** The profile's palette; brand color muted and in proportion. Styling fits the person.
+28. **Wardrobe and color.** The profile's palette; brand color muted and in proportion. Styling fits the person. Across the batch, fail two people in the same outer-layer color or the same kind of top.
 29. **Copy space,** when asked for: one side soft, mid-to-dark, low in contrast and neutral, with no window, lamp or hot highlight behind where the type goes.
 30. **Angle fits the beat.** Slightly high and close before the moment, eye level during it, slightly low after it, shot past something real in the room. Fail a dramatic tilt or an angle that fights the moment.
 31. **Crops.** Room to crop to 16:9 and 4:5 without cutting head or hands. No border.
